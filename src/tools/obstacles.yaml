@@ -1,0 +1,29 @@
+map_yaml: resources/maps/kinematic_localization/map.yaml
+raceline_json: resources/raceline/map/global_waypoints.json
+waypoint_key: global_traj_wpnts_iqp
+output_prefix: resources/maps/kinematic_localization/map_obstacles
+start_s: 34.0
+gui:
+  default_size: 0.25
+  size_step: 0.05
+  minimum_size: 0.05
+  max_window_width: 1400
+  max_window_height: 900
+  delete_radius_px: 30
+obstacles:
+- s: 39.527
+  d: 0.135
+  size: 0.4
+  label: gui_1
+- s: 32.946
+  d: 0.265
+  size: 0.4
+  label: gui_2
+- s: 25.128
+  d: 0.073
+  size: 0.4
+  label: gui_3
+- s: 16.867
+  d: -0.293
+  size: 0.4
+  label: gui_4
