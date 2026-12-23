@@ -12,3 +12,7 @@ __pycache__/
 
 # Matplotlib font cache
 .matplotlib/
+
+# Generated global trajectories (keep the format guide only)
+resources/raceline/*
+!resources/raceline/README.md
